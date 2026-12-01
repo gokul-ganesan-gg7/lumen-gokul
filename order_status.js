@@ -18,5 +18,5 @@ export const orders = [
 export function getOrdersByStatus(status) {
     return orders.filter((order) => order.status === status);
 }
-const processingOrders = getOrdersByStatus(OrderStatus.Processing);
+export const processingOrders = getOrdersByStatus(OrderStatus.Processing);
 console.log("Processing orders:", processingOrders);
