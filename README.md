@@ -154,3 +154,31 @@ To run the TypeScript source directly, use `tsx` through npm:
 ```sh
 npx --yes tsx order_status.ts
 ```
+
+## Tech-M Banking Project
+
+The standalone [Tech-M Banking Project](Tech-M%20Banking%20Project/README.md)
+is an educational Python simulation. It keeps accounts in memory only and
+does not connect to banks or process real money.
+
+Start the local FastAPI browser app from the repository root:
+
+```sh
+python -m pip install -r "Tech-M Banking Project/requirements.txt"
+python -m uvicorn web:app --reload --app-dir "Tech-M Banking Project"
+```
+
+Then open `http://127.0.0.1:8000`. The app has no authentication and is for
+local demonstration only. Account data is cleared when the server restarts.
+
+Run the console version:
+
+```sh
+python "Tech-M Banking Project/main.py"
+```
+
+Run its tests:
+
+```sh
+python -m unittest discover -s "Tech-M Banking Project" -p "test_*.py" -v
+```
